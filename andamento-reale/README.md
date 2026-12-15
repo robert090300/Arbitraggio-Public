@@ -1,0 +1,21 @@
+# Operazioni reali · Predict ↔ Limitless
+
+**Risultato complessivo -3,797858 USD**
+
+9 operazioni concluse · 2 in guadagno · 7 in perdita · 0 in pareggio
+
+| Data | Ora italiana | Mercato | Chiusura | Esito | Netto (USD) |
+|---|---|---|---|---|---:|
+| 15/12/2026 | 19:10:53 CET | ETH 5 min | Regolamento | Perdita | -1,627676 |
+| 15/12/2026 | 15:16:09 CET | ETH 5 min | Regolamento | Perdita | -0,985436 |
+| 15/12/2026 | 12:40:35 CET | BTC 5 min | Regolamento dopo recupero | Perdita | -0,066963 |
+| 15/12/2026 | 11:10:44 CET | ETH 5 min | Regolamento | Perdita | -0,561097 |
+| 15/12/2026 | 06:01:11 CET | BTC 15 min | Regolamento | Guadagno | +1,868520 |
+| 15/12/2026 | 05:26:17 CET ¹ | BTC 5 min | Vendita di recupero | Perdita | -0,420710 |
+| 14/12/2026 | 23:01:12 CET | BTC 15 min | Regolamento | Guadagno | +1,377540 |
+| 14/12/2026 | 01:25:40 CET | BTC 5 min | Regolamento | Perdita | -1,632308 |
+| 13/12/2026 | 19:03:35 CET ¹ | BTC 15 min | Vendita di recupero | Perdita | -1,749728 |
+
+Il registro include solo le operazioni reali concluse della strategia 0,06%. Ogni riga riporta il risultato realizzato registrato dal bot, incluse le eventuali vendite di recupero. Il totale è calcolato prima degli arrotondamenti. Sono esclusi i movimenti di fondi e i costi esterni all’operazione.
+
+¹ Orario stimato dall’invio al completamento del recupero, usando la durata registrata dal bot.
