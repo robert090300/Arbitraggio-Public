@@ -1,11 +1,12 @@
 # Operazioni reali · Predict ↔ Limitless
 
-**Risultato complessivo -1,304409 USD**
+**Risultato complessivo -2,931921 USD**
 
-18 operazioni concluse · 6 in guadagno · 12 in perdita · 0 in pareggio
+19 operazioni concluse · 6 in guadagno · 13 in perdita · 0 in pareggio
 
 | Data | Ora italiana | Mercato | Chiusura | Esito | Netto (USD) |
 |---|---|---|---|---|---:|
+| 18/12/2026 | 06:45:47 CET | ETH 15 min | Regolamento | Perdita | -1,627512 |
 | 17/12/2026 | 23:25:56 CET | ETH 5 min | Regolamento | Perdita | -1,565801 |
 | 17/12/2026 | 16:15:55 CET | ETH 15 min | Regolamento | Perdita | -1,182528 |
 | 17/12/2026 | 16:01:30 CET | ETH 5 min | Regolamento | Guadagno | +2,584868 |
